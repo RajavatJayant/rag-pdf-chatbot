@@ -128,14 +128,3 @@ rag-document-chatbot/
 
 ---
 
-## 👤 Author
-
-**Jayant Rajavat**  
-B.Tech CSE (AI/ML) — Ajay Kumar Garg Engineering College  
-[LinkedIn](https://linkedin.com/in/jayant-rajavat) · [GitHub](https://github.com/RajavatJayant)
-
----
-
-## 📜 License
-
-MIT License — feel free to use and modify.
